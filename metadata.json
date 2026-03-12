@@ -1,0 +1,5 @@
+{
+  "name": "AI CivicEye",
+  "description": "AI-Powered Smart Municipal Problem Detection and Management System",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
